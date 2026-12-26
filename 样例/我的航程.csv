@@ -1,0 +1,6 @@
+﻿"站号","水深 m","原始深度约数","名称","分类或标签","出处","类型","站点信息","拍摄时间或日期说明","目标标注状态","UUID","来源链接","已收录"
+"1","410.8","否","冠水母","Atolla","MBARI / FathomNet","ROV 图像","遥控潜水器 Ventana","2019-01-07T19:13:19.019Z","VERIFIED","414266ef-4de0-495d-afd0-19c8637633f0","https://database.fathomnet.org/static/m3/framegrabs/Ventana/images/4169/20190107T191319Z-e087a055-9ae8-4ff9-9a4b-53d1b611a28e.png","是"
+"9","3000","是","星环水母","Rhopalonematidae","NOAA Ocean Exploration","实拍照片","美属萨摩亚海域","2017","不适用","","https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20201013/","是"
+"11","3700","是","深红水螅水母","Crossota","NOAA Ocean Exploration","科考视频帧","马里亚纳海域 · Enigma 海山","2016-04-24","不适用","","https://oceanexplorer.noaa.gov/multimedia/video-playlist-best-jellyfish/","是"
+"12","4290","否","白色无鳍章鱼","Incirrata","NOAA Ocean Exploration","实拍照片","夏威夷群岛 · 内克尔岛东北","2016","不适用","","https://oceanexplorer.noaa.gov/expedition-feature/okeanos-ex1903-logs-june28/","是"
+"13","5100","否","黄尾海参","Psychropotes longicauda","DeepCCZ / NOAA","实拍照片","克拉里昂–克利珀顿区西部","2018","不适用","","https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20210201/","是"

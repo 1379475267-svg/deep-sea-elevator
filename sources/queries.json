@@ -1,0 +1,18 @@
+{
+  "obs-Atolla.json": {
+    "url": "https://database.fathomnet.org/api/images/query/concept/Atolla",
+    "sha256": "aa7e55f03046f37aa9c0c0591669984674fbb2ca7aec7e2bb38e5074e94ce5ee"
+  },
+  "obs-Macropinna.json": {
+    "url": "https://database.fathomnet.org/api/images/query/concept/Macropinna%20microstoma",
+    "sha256": "b996d478e36a2bfb9b2a395642fb0fdbff350a26cd3d9aad9880ccd95b64a4fb"
+  },
+  "obs-Vampyroteuthis.json": {
+    "url": "https://database.fathomnet.org/api/images/query/concept/Vampyroteuthis%20infernalis",
+    "sha256": "58998a064bdebcab849dabeb5b219be1331a2992838d7403653f05de2fe6f52d"
+  },
+  "obs-Grimpoteuthis.json": {
+    "url": "https://database.fathomnet.org/api/images/query/concept/Grimpoteuthis",
+    "sha256": "05afbee8867e0c83bedc88865af38e70c3d1ee55045504c16e3885cf415e9d11"
+  }
+}

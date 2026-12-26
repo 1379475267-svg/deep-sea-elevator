@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#061828">
+<title>深海电梯 · 从海面到挑战者深渊</title>
+<style>@@style.css@@</style>
+</head>
+<body>
+<main id="dive">
+<canvas id="water" aria-label="海洋与生物形态示意图"></canvas>
+<header class="top">
+<button class="brand" id="home" aria-label="深海电梯，返回海面" title="返回海面">
+<svg viewBox="0 0 50 50" width="46" height="46" stroke="currentColor" stroke-width="2.1" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M6 19a20 20 0 1 1 0 12M5 25h9M10 18q16 6 27-2M11 31q13 1 25-5M15 37q10 0 16-4"/><path d="M24 5v9m-4-4 4 4 4-4"/><circle cx="4.4" cy="25" r="1.4" fill="currentColor"/></svg>
+<span>深海电梯<small>OCEAN DESCENT</small></span></button>
+<nav aria-label="功能">
+<button id="deck" aria-current="page"><i data-icon="compass"></i>下潜舱</button>
+<button id="gallery"><i data-icon="book"></i>图鉴<span id="total"></span></button>
+<button id="hunt"><i data-icon="aperture"></i>寻踪挑战</button>
+<button id="archive"><i data-icon="layers"></i>影像库</button>
+</nav>
+<div class="settings"><button id="motion" title="暂停环境动效" aria-label="暂停环境动效"></button><button id="about" aria-label="探索指南与资料" title="探索指南与资料"><i data-icon="info" data-size="21"></i></button></div>
+</header>
+<section class="depthInfo" aria-label="深度">
+<button id="quick" title="选择站点" aria-label="选择水层与站点"><span class="dot"></span><span id="zone">微光层</span><i data-icon="v" data-size="15"></i></button>
+<div class="meters"><span id="m">410.8</span><span class="unit">m</span></div>
+<div class="position"><span id="depthHint"></span><span id="depthBar"></span></div>
+</section>
+<section id="readout" aria-live="polite" aria-atomic="true">
+<div id="context"></div>
+<h1 id="name"></h1><div id="species"></div>
+<p id="lead"></p>
+<div class="action"><button id="facts" class="mint"></button><button id="collect" class="outline"></button></div>
+</section>
+<div id="visualCaption">形态示意 · 非等比例</div>
+<div id="rail" aria-label="水深标尺">
+<div id="scale"></div><div class="railbar"></div><div class="railline"></div>
+<input id="depth" type="range" aria-label="自由探索深度，单位米" min="0" max="10897" step="0.1" value="410.8">
+<div class="rulerHelp">水深 / m</div>
+</div>
+<div class="console">
+<div class="hint"><span class="mouse"></span><span>滚轮或 ↑ ↓ 切换站点</span></div>
+<div class="drive"><button id="up"><i data-icon="up"></i>上一站</button>
+<button id="auto" class="auto" aria-pressed="false"></button>
+<button id="down">下一站<i data-icon="down"></i></button></div>
+<button id="stations" title="展开站点目录"><i data-icon="layers" data-size="16"></i><span id="where"></span><i data-icon="v" data-size="15"></i></button>
+</div>
+<div id="helpLine" class="sr">图像、机构考察与论文采样记录按深度串联，来自不同地点、年代。点击生物档案查看出处。</div>
+</main>
+<dialog id="dialog" aria-label="探索工具"></dialog>
+<div id="notice" role="status"></div>
+<noscript>请在启用 JavaScript 的浏览器中打开这个离线文件。</noscript>
+<script>
+@@common.js@@
+@@backup.js@@
+const COUNTS=@@records.json@@, PROFILE=@@route.json@@, PHOTOS=@@photos.json@@;
+@@life.js@@
+@@ocean.js@@
+@@app.js@@
+</script>
+</body>
+</html>

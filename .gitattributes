@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.jpg binary
+*.png binary
+*.csv -text whitespace=cr-at-eol
+/*.html linguist-generated=true
+src/records.json linguist-generated=true
+**/queries.json linguist-generated=true

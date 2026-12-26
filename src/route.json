@@ -1,0 +1,310 @@
+{
+  "organisms": {
+    "atolla": [
+      "冠水母",
+      "Atolla",
+      "和普通的伞形水母比，冠水母的伞部有一圈明显的沟。一些种类还拖着一根格外长的触手。",
+      "https://www.mbari.org/animal/deep-sea-crown-jelly/"
+    ],
+    "barrel": [
+      "管眼鱼",
+      "Macropinna microstoma",
+      "头前方透明的罩子下藏着两只管状眼。它能把眼睛从朝上转向前方。插图中的绿色结构才是眼睛。",
+      "https://www.mbari.org/animal/barreleye-fish/"
+    ],
+    "vampire": [
+      "吸血乌贼",
+      "Vampyroteuthis infernalis",
+      "腕之间有膜相连，还有两根能伸出的细丝。它能收集海雪等飘落的颗粒，名字容易让人误会它的食性。",
+      "https://www.mbari.org/animal/vampire-squid/"
+    ],
+    "dumbo": [
+      "小飞象章鱼",
+      "Grimpoteuthis",
+      "那对像“耳朵”的结构其实是鳍。鳍与相连的腕膜都能帮助它在水中移动。",
+      "https://oceantoday.noaa.gov/dumbooctopus/"
+    ],
+    "cosmic": [
+      "星环水母",
+      "Rhopalonematidae",
+      "细细的触手从伞缘向四周伸开。这张照片里的水母只标到科，中文名沿用照片 Cosmic Jellyfish 的意译。",
+      "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20201013/"
+    ],
+    "eel": [
+      "深海鳗群",
+      "Ilyophis arx",
+      "海山上的相机拍到了聚集在诱饵周围的鳗鱼。摄像装置会吸引动物，镜头中的密度不代表平时海底的密度。",
+      "https://oceanexplorer.noaa.gov/news/eels/"
+    ],
+    "crossota": [
+      "深红水螅水母",
+      "Crossota",
+      "视频中能看到两组长度不同的触手。伸开触手、伞部静止的姿势，让研究者联想到等待猎物的捕食方式。",
+      "https://oceanexplorer.noaa.gov/multimedia/video-playlist-best-jellyfish/"
+    ],
+    "casper": [
+      "白色无鳍章鱼",
+      "Incirrata",
+      "这只颜色很浅的小章鱼趴在沉积物覆盖的岩石上。对比小飞象章鱼，它没有那对像耳朵一样的鳍。",
+      "https://oceanexplorer.noaa.gov/expedition-feature/okeanos-ex1903-logs-june28/"
+    ],
+    "gummy": [
+      "黄尾海参",
+      "Psychropotes longicauda",
+      "研究人员给它取了“软糖松鼠”的昵称。照片右侧是取食的一端，长长的尾状突起指向另一侧。",
+      "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20210201/"
+    ],
+    "rattail": [
+      "鼠尾鳕类",
+      "Macrouridae",
+      "它的身体从粗壮的前部逐渐收细，尾端拖成一条长线。原始图注只标为 rattail，没给出种名。",
+      "https://schmidtocean.org/new-species-and-surprising-findings-in-the-mariana-trench/"
+    ],
+    "giant": [
+      "巨型端足类",
+      "Alicella gigantea",
+      "它与虾同属甲壳动物。研究区的相机记录和诱捕标本来自不同深度，不能把标本体长直接配到每张照片上。",
+      "https://www.sciencedirect.com/science/article/pii/S0967064512001932"
+    ],
+    "snail": [
+      "马里亚纳狮子鱼",
+      "Liparidae",
+      "海沟里的蜗牛鱼又叫狮子鱼。宽大的胸鳍和逐渐收细的身形便于辨认，插图只表达这一类鱼的轮廓。",
+      "https://schmidtocean.org/new-species-and-surprising-findings-in-the-mariana-trench/"
+    ],
+    "izu": [
+      "小笠原狮子鱼",
+      "Pseudoliparis sp.",
+      "研究团队从影像将其归入 Pseudoliparis 属。另一处海沟取得的标本有自己的编号和深度，不能替这尾鱼确定种名。",
+      "https://www.uwa.edu.au/news/Article/2023/April/Scientists-break-new-record-after-finding-worlds-deepest-fish"
+    ],
+    "amph": [
+      "海沟端足类",
+      "Hirondellea gigas",
+      "这种小型甲壳动物身体侧扁，腹部能弯曲，胸部有多对附肢。这里标记的是研究样本的采集水深。",
+      "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0206710"
+    ]
+  },
+  "origin": "https://oceanexplorer.noaa.gov/ocean-fact/light-distributed/",
+  "stations": [
+    {
+      "id": "414266ef",
+      "intro": "水层里漂着一顶深红的冠。沿着伞缘看，触手一根根向外舒展。"
+    },
+    {
+      "id": "628d5612",
+      "intro": "别急着找嘴上方的两个黑点。真正的眼睛藏在那顶透明的头罩里。"
+    },
+    {
+      "id": "537890fc",
+      "intro": "它有一件暗红的“披风”，却靠收集从上层落下的颗粒生活。"
+    },
+    {
+      "id": "548779f4",
+      "intro": "又遇到了冠水母。比较前后两条影像时，先看看它们的拍摄日期。"
+    },
+    {
+      "id": "49d0ded3",
+      "intro": "上方的天然光已极弱。一根几乎看不见的细丝，可以替它收集食物。"
+    },
+    {
+      "id": "bb883677",
+      "intro": "同一属的水母，在更深的水层也被拍到过。几张照片还不足以勾出它的全部分布。"
+    },
+    {
+      "id": "f7a6a61f",
+      "intro": "这对轻轻扇动的“耳朵”是鳍。腕之间的薄膜，把身体托成一顶小伞。"
+    },
+    {
+      "id": "2bae1c5b",
+      "intro": "第二条小飞象章鱼的影像来自另一次下潜。两次拍到的可能是不同个体。"
+    },
+    {
+      "id": "cosmic",
+      "m": 3000,
+      "approx": true,
+      "org": "NOAA Ocean Exploration",
+      "when": "2017",
+      "place": "美属萨摩亚海域",
+      "kind": "实拍照片",
+      "photo": "cosmic",
+      "credit": "NOAA Ocean Exploration, 2017 American Samoa",
+      "intro": "隔着大片黑暗，一圈细丝围绕透明的伞部展开，像一颗有光环的行星。"
+    },
+    {
+      "id": "eel",
+      "m": 3083,
+      "org": "DeepCCZ / NOAA",
+      "when": "DeepCCZ 考察",
+      "place": "克拉里昂–克利珀顿区西南部",
+      "kind": "诱饵相机",
+      "intro": "海山顶上的相机前，一群鳗鱼正向诱饵靠拢。是什么把它们聚到了一起？"
+    },
+    {
+      "id": "crossota",
+      "m": 3700,
+      "approx": true,
+      "org": "NOAA Ocean Exploration",
+      "when": "2016-04-24",
+      "place": "马里亚纳海域 · Enigma 海山",
+      "kind": "科考视频帧",
+      "photo": "crossota",
+      "credit": "NOAA Ocean Exploration, 2016 Deepwater Exploration of the Marianas",
+      "intro": "两种长度的触手垂在一顶小小的伞下。打开实拍，找找伞内金黄色的部分。"
+    },
+    {
+      "id": "casper",
+      "m": 4290,
+      "org": "NOAA Ocean Exploration",
+      "when": "2016",
+      "place": "夏威夷群岛 · 内克尔岛东北",
+      "kind": "实拍照片",
+      "photo": "casper",
+      "credit": "NOAA Ocean Exploration, Hohonu Moana 2016",
+      "photoPage": "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20200802/",
+      "intro": "那团伏在岩石上的淡白色轮廓是一只小章鱼。它和前面的小飞象章鱼有什么不同？"
+    },
+    {
+      "id": "gummy",
+      "m": 5100,
+      "org": "DeepCCZ / NOAA",
+      "when": "2018",
+      "place": "克拉里昂–克利珀顿区西部",
+      "kind": "实拍照片",
+      "photo": "gummy",
+      "credit": "DeepCCZ expedition",
+      "intro": "海底出现一只黄色的“软糖松鼠”。它拖着醒目的突起，前端有一圈取食用的触手。"
+    },
+    {
+      "id": "rattail",
+      "m": 6000,
+      "approx": true,
+      "org": "Schmidt Ocean Institute",
+      "when": "2014",
+      "place": "马里亚纳海沟",
+      "kind": "着陆器影像",
+      "intro": "一条尾巴逐渐变细的鱼游进着陆器的镜头。资料给的水深是近似值。"
+    },
+    {
+      "id": "giant",
+      "m": 6979,
+      "org": "Jamieson 等",
+      "when": "2013 年论文",
+      "place": "西南太平洋 · 克马德克海沟",
+      "kind": "论文 · 诱饵相机",
+      "intro": "个头惊人的端足类围着诱饵活动。这里用的是相机记录的水深，标本采集深度另计。"
+    },
+    {
+      "id": "snail",
+      "m": 8143,
+      "org": "Schmidt Ocean Institute",
+      "when": "2014",
+      "place": "马里亚纳海沟",
+      "kind": "科考视频",
+      "intro": "镜头下，一尾身形柔软的鱼掠过海底。它来自马里亚纳，与下一站的鱼不在同一条海沟。"
+    },
+    {
+      "id": "izu",
+      "m": 8336,
+      "org": "西澳大学等",
+      "when": "2022 年考察",
+      "place": "伊豆–小笠原海沟",
+      "kind": "着陆器影像",
+      "intro": "一尾幼小的狮子鱼出现在八千米以下。这段珍贵影像留下了一个属名和一道深度纪录。"
+    },
+    {
+      "id": "amph-izu",
+      "key": "amph",
+      "m": 9450,
+      "org": "Kobayashi 等",
+      "when": "2019 年论文",
+      "place": "伊豆–小笠原海沟",
+      "kind": "论文 · 采集样本",
+      "intro": "再往下，把视线移到体型更小的甲壳动物。这个深度来自论文中的标本采集说明。"
+    },
+    {
+      "id": "amph-end",
+      "key": "amph",
+      "m": 10897,
+      "org": "Kobayashi 等",
+      "when": "2019 年论文",
+      "place": "马里亚纳海沟 · 挑战者深渊",
+      "kind": "论文 · 采集样本",
+      "intro": "旅程停在一份万米之下的端足类采集记录。这里是本次路线的终点，海沟仍有自己的起伏。"
+    }
+  ],
+  "missions": [
+    {
+      "id": "crossota",
+      "clue": "找出发亮的伞部",
+      "tip": "寻找一圈暖金色的亮斑。",
+      "target": [
+        0.423,
+        0.199,
+        0.074,
+        0.105
+      ],
+      "why": "金黄色区域在水母的伞内，长短不一的触手从伞缘向下伸出。",
+      "answers": [
+        "左下的触手末端",
+        "偏上方的圆形结构",
+        "右下的暗区"
+      ],
+      "choice": 1
+    },
+    {
+      "id": "casper",
+      "clue": "找到章鱼朝向镜头的眼睛",
+      "tip": "在浅色外套膜前方，找一颗深色小点。",
+      "target": [
+        0.508,
+        0.456,
+        0.046,
+        0.075
+      ],
+      "why": "深色的小眼睛与浅色身体形成了强烈对比。它没有小飞象章鱼的鳍。",
+      "answers": [
+        "身体中部偏上方的黑点",
+        "左下方伸开的腕",
+        "画面右边的碎石"
+      ],
+      "choice": 0
+    },
+    {
+      "id": "gummy",
+      "clue": "找出海参的取食端",
+      "tip": "尾状突起在左边，取食触手靠近另一端。",
+      "target": [
+        0.809,
+        0.462,
+        0.1,
+        0.16
+      ],
+      "why": "原始图注说明，画面右侧的红褐色突起是取食触手。",
+      "answers": [
+        "左上方的长突起",
+        "中央的黄色背部",
+        "右端红褐色小突起"
+      ],
+      "choice": 2
+    },
+    {
+      "id": "cosmic",
+      "clue": "找到包围金色结构的透明伞体",
+      "tip": "细丝围成一圈，向中心找透明的穹顶。",
+      "target": [
+        0.484,
+        0.471,
+        0.076,
+        0.117
+      ],
+      "why": "透明的伞体位于中央，两侧还有大量向外辐射的细触手。",
+      "answers": [
+        "画面中央的透明穹顶",
+        "画面左缘远处的细丝",
+        "右下角的海水"
+      ],
+      "choice": 0
+    }
+  ]
+}
